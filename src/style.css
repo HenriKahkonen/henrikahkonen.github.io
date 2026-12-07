@@ -83,6 +83,24 @@ p {
   margin: 0;
 }
 
+.portfolio-field {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.portfolio-field h2, b ,p {
+  margin-left: 20px;
+}
+
+.portfolio-item {
+  margin-top: 40px;
+}
+
+
+ul {
+  text-align: left;
+}
+
 code,
 .counter {
   font-family: var(--mono);
